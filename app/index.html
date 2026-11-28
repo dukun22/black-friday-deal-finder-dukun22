@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals, checked 28 Nov 2026. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <div>
+        <h1>DealHound</h1>
+        <p class="tagline">Black Friday &amp; Cyber Monday 2026 — real deals, checked by hand</p>
+      </div>
+    </div>
+    <div class="masthead-stats">
+      <span class="stat"><strong id="deal-count">36</strong> deals</span>
+      <span class="stat">Checked <strong>28 Nov 2026, 09:15 WIB</strong></span>
+      <span class="stat">Sales run to <strong>30 Nov</strong></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, e.g. AirPods, OLED, MacBook…" autocomplete="off">
+    </label>
+    <div class="filter-row">
+      <div class="pills" id="category-pills" role="group" aria-label="Category">
+        <button type="button" data-category="All" class="pill active">All</button>
+        <button type="button" data-category="Laptops" class="pill">Laptops</button>
+        <button type="button" data-category="TVs" class="pill">TVs</button>
+        <button type="button" data-category="Audio" class="pill">Audio</button>
+        <button type="button" data-category="Gaming" class="pill">Gaming</button>
+        <button type="button" data-category="Phones &amp; Smart Home" class="pill">Phones &amp; Smart Home</button>
+      </div>
+      <div class="selects">
+        <label>Store
+          <select id="store-filter">
+            <option value="All">All stores</option>
+            <option>Amazon</option>
+            <option>Best Buy</option>
+            <option>Walmart</option>
+            <option>Target</option>
+            <option>Lenovo</option>
+          </select>
+        </label>
+        <label>Discount
+          <select id="discount-filter">
+            <option value="0">Any discount</option>
+            <option value="30">30% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort-order">
+            <option value="discount">Discount</option>
+            <option value="saving">Saving</option>
+            <option value="price">Price</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="result-line" id="result-line">Showing 36 deals</p>
+  </section>
+
+  <section class="grid" id="deal-grid" aria-live="polite"></section>
+
+  <p class="empty" id="empty-state" hidden>No deals match. Try a different search or clear a filter.</p>
+
+  <section class="verify">
+    <h2>How we verify a deal</h2>
+    <p>Every price on this page was read from a deals source that names the store, on 27–28 November 2026 — the check time is printed on every card, with the source that reported it. The verdict on each card comes from the numbers alone: <strong>REAL DEAL</strong> means 30% off or more, <strong>GOOD DEAL</strong> 15–29% off, <strong>WEAK</strong> under 15% — a small cut is labelled honestly instead of dressed up. Prices can change or sell out; the store link opens that store's own search for the product, so you can confirm the live price before you pay.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealHound is an independent list, not affiliated with Amazon, Best Buy, Walmart, Target or Lenovo, and no store paid for a listing. Prices checked 28 Nov 2026, 09:15 WIB (UTC+7). All prices in US dollars.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
